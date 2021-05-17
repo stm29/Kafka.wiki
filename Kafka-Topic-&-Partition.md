@@ -16,3 +16,16 @@
 - Data which published is **immutable** (can't be changed) after publish
 - We can have **1 r many partition** in a single topic
 - **In Multi Broker Kafka Cluster , Partitions are distributed across whole cluster i.e., For Ex: P0(Partition) will be on B1(Broker1), P2 will be in B2, P1 & P3 will be in B#**
+
+
+***
+### **Message Publishing**
+- 1Topic & 1Partition
+  - Message will published
+- 1Topic & 2Partition 
+  - Message will get randomly published by default ,without any pattern followed ( **But we can control it i.e., we can send a message to only one Partition** )
+- 1Topic & 2Partition - **redirecting message to particular partition**
+  - **Partitioner method should contain following arguments**
+    - key_bytes
+    - all_partition
+    - available_partition
