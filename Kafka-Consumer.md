@@ -12,3 +12,4 @@
 - Logical grouping of 1 or more consumer
 - Consumer instances are separate process
 - **Consumer instance of same consumer group can be on different nodes**
+- **Consumer can consume from more than 1 partition**
